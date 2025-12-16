@@ -1,0 +1,50 @@
+[
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/pizzas"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "headers": {
+        "Content-Type": ["application/json"]
+      },
+      "body": "[{\"id\":1,\"name\":\"Маргарита kk\",\"description\":\"Улаан лооль looli, моцарелла\",\"price\":18000,\"category\":\"Уламжлалт\"},{\"id\":2,\"name\":\"Пепперони kk\",\"description\":\"Пепперони, моцарелла\",\"price\":22000,\"category\":\"Махтай\"},{\"id\":3,\"name\":\"Хавар\",\"description\":\"Ногооны пицца\",\"price\":20000,\"category\":\"Ногооны\"}]"
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "POST",
+      "path": "/pizzas"
+    },
+    "httpResponse": {
+      "statusCode": 201,
+      "headers": {
+        "Content-Type": ["application/json"]
+      },
+      "body": "{\"message\":\"Амжилттай нэмэгдлээ!\"}"
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "PUT",
+      "path": "/pizzas/\\d+"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "headers": {
+        "Content-Type": ["application/json"]
+      },
+      "body": "{\"message\":\"Амжилттай засагдлаа!\"}"
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "DELETE",
+      "path": "/pizzas/\\d+"
+    },
+    "httpResponse": {
+      "statusCode": 204
+    }
+  }
+]

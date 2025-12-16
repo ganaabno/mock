@@ -1,0 +1,68 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "url": "/pizzas"
+    },
+    "response": {
+      "status": 200,
+      "jsonBody": [
+        {
+          "id": 1,
+          "name": "Маргарита kk",
+          "description": "Улаан лооль looli, моцарелла",
+          "price": 18000,
+          "category": "Уламжлалт"
+        },
+        {
+          "id": 2,
+          "name": "Пепперони kk",
+          "description": "Пепперони, моцарелла",
+          "price": 22000,
+          "category": "Махтай"
+        },
+        {
+          "id": 3,
+          "name": "Хавар",
+          "description": "Ногооны пицца",
+          "price": 20000,
+          "category": "Ногооны"
+        }
+      ],
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "POST",
+      "url": "/pizzas"
+    },
+    "response": {
+      "status": 201,
+      "jsonBody": { "message": "Амжилттай хадгаллаа!" },
+      "headers": { "Content-Type": "application/json" }
+    }
+  },
+  {
+    "request": {
+      "method": "PUT",
+      "urlPattern": "/pizzas/[0-9]+"
+    },
+    "response": {
+      "status": 200,
+      "jsonBody": { "message": "Амжилттай заслаа!" },
+      "headers": { "Content-Type": "application/json" }
+    }
+  },
+  {
+    "request": {
+      "method": "DELETE",
+      "urlPattern": "/pizzas/[0-9]+"
+    },
+    "response": {
+      "status": 204
+    }
+  }
+]
